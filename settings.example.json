@@ -1,0 +1,12 @@
+{
+  "_readme": "把与默认值不同的键合并进 global settings.json：Windows = %USERPROFILE%\\.pi\\agent\\settings.json，macOS/Linux = ~/.pi/agent/settings.json。不要提交 auth.json 或任何 API key。以 _ 开头的键是说明，不要复制。",
+
+  "theme": "dark",
+  "_theme": "system = 跟随终端配色（默认，看起来像什么都没装）| dark | light | light/dark = 跟随终端明暗自动切换。也可以在 pi 里用 /settings → Theme 修改。",
+
+  "enableSkillCommands": true,
+  "_enableSkillCommands": "让 /技能名 出现在交互式命令补全里；默认已为 true，显式写上便于换机核对。",
+
+  "shellPath": "C:\\Users\\Administrator\\.pi\\agent\\win-git-bash\\bin\\bash.exe",
+  "_shellPath": "仅 Windows：指向 pi 自带的 git-bash。换机器时改成对应路径，非 Windows 直接删掉此键。"
+}
