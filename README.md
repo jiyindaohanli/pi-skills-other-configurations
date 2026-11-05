@@ -56,6 +56,8 @@ pi 1.5.0 内核**不显示生成速度**（bundle 里搜不到 `tok/s` / `tokens
    | `theme` | `system`（默认，跟随终端配色）\| `dark` \| `light` \| `light/dark`（跟随终端明暗） |
    | `enableSkillCommands` | 让 `/技能名` 出现在命令补全里 |
    | `shellPath` | Windows 下指向 pi 自带的 git-bash |
+   | `fullscreenScrollbar` | 全屏模式滚动条：`always` \| `auto` \| `never` |
+   | `fullscreenWheelScrollLines` | 全屏模式滚轮每格滚动行数（默认 3） |
 
 4. 其余配置（默认模型、API key、MCP 服务器、packages）在新机器上单独执行 `pi` 引导或 `pi auth login` 完成。
 

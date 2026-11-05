@@ -8,5 +8,11 @@
   "_enableSkillCommands": "让 /技能名 出现在交互式命令补全里；默认已为 true，显式写上便于换机核对。",
 
   "shellPath": "C:\\Users\\Administrator\\.pi\\agent\\win-git-bash\\bin\\bash.exe",
-  "_shellPath": "仅 Windows：指向 pi 自带的 git-bash。换机器时改成对应路径，非 Windows 直接删掉此键。"
+  "_shellPath": "仅 Windows：指向 pi 自带的 git-bash。换机器时改成对应路径，非 Windows 直接删掉此键。",
+
+  "fullscreenScrollbar": "always",
+  "_fullscreenScrollbar": "全屏模式的滚动条显示策略：always | auto | never。",
+
+  "fullscreenWheelScrollLines": 6,
+  "_fullscreenWheelScrollLines": "全屏模式滚轮每格滚动的行数（默认 3，调大滚得更快）。"
 }
