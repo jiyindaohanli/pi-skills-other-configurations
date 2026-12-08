@@ -14,5 +14,12 @@
   "_fullscreenScrollbar": "全屏模式的滚动条显示策略：always | auto | never。",
 
   "fullscreenWheelScrollLines": 6,
-  "_fullscreenWheelScrollLines": "全屏模式滚轮每格滚动的行数（默认 3，调大滚得更快）。"
+  "_fullscreenWheelScrollLines": "全屏模式滚轮每格滚动的行数（默认 3，调大滚得更快）。",
+
+  "packages": [
+    "npm:pi-permission-system",
+    "npm:@postman/postman-plugin",
+    "npm:billion-context"
+  ],
+  "_packages": "pi 扩展包（settings.json 的 packages 数组）。pi 启动时会自己把缺的包装进 ~/.pi/agent/npm 并加载；增删后用 `pi update --extensions` 对齐，`pi list` 核对。billion-context 需要先 `npm i -g billion-context`，再由 `bili plugin install pi` 写入本条（见 README）。"
 }
